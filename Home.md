@@ -15,6 +15,12 @@ The measurements have been performed during 5.3 weeks. The measurement data of t
 
 ![Radon_Correlation-Setup](https://github.com/Drolla/WavePlus_Bridge/wiki/Radon_Correlation-Graph_Abs.png)
 
+The graph shows clearly a correlation between the Airthings Wave Plus devices and the Corentium Plus. But the differences between the measurements of the 3 devices seems be pretty high, at least higher than the the specified order of 10% - 20%.
+
+There seems also a certain correlation between the Aware RM-80 radiation monitor and the 3 other Radon measurement devices, but it somewhat difficult to make clear conclusions; sometimes the RM-80 follows the tendency of the Radon measurment devices, and sometimes not really.
+
 The following graph shows how the two Airthings Wave Plus correlate with the Corentium Plus device:
 
 ![Radon_Correlation-Setup](https://github.com/Drolla/WavePlus_Bridge/wiki/Radon_Correlation-Graph_Rel.png)
+
+This graph shows clearly a much lower accuracy of the Airthings Wave Plus and Corentium Plus devices, than the specified one.
