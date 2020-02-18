@@ -11,7 +11,7 @@ The 3 radon measurement devices as well as an Aware RM-80 radiation monitor have
 
 ![Radon_Correlation-Setup](https://github.com/Drolla/WavePlus_Bridge/wiki/Radon_Correlation-Setup.png)
 
-The measurements have been performed during 5.3 weeks. The measurement data of the 4 devices is shown in the following graph:
+The measurements have been performed during 5.3 weeks. The 24-hour-average values of the Airthings Wave Plus devices have been registered. To have the same averaging duration, the measurements of the Corentium Plus and Aware RM-80 radiation monitor have also been averaged over 24 hours. The measurement data of the 4 devices is shown in the following graph:
 
 ![Radon_Correlation-Setup](https://github.com/Drolla/WavePlus_Bridge/wiki/Radon_Correlation-Graph_Abs.png)
 
