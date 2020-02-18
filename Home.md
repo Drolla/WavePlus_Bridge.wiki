@@ -11,4 +11,10 @@ The 3 radon measurement devices as well as an Aware RM-80 radiation monitor have
 
 ![Radon_Correlation-Setup](https://github.com/Drolla/WavePlus_Bridge/wiki/Radon_Correlation-Setup.png)
 
-The measurements have been performed during 5.3 weeks. 
+The measurements have been performed during 5.3 weeks. The measurement data of the 4 devices is shown in the following graph:
+
+![Radon_Correlation-Setup](https://github.com/Drolla/WavePlus_Bridge/wiki/Radon_Correlation-Graph_Abs.png)
+
+The following graph shows how the two Airthings Wave Plus correlate with the Corentium Plus device:
+
+![Radon_Correlation-Setup](https://github.com/Drolla/WavePlus_Bridge/wiki/Radon_Correlation-Graph_Rel.png)
