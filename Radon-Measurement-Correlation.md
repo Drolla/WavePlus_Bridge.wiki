@@ -1,4 +1,4 @@
-# Correlation between Airthings Wave Plus and Corentium Plus
+# Correlation between Airthings Wave Plus and Corentium Plus Devices
 
 This page compares the Radon measurement results between **two Airthings Wave Plus** devices and **one Corentium Plus** device. These two devices types have the following Radon measurement sensitivities:
 
