@@ -9,6 +9,6 @@ This page compares the Radon measurement results between **two Airthings Wave Pl
 
 The 3 radon measurement devices as well as an Aware RM-80 radiation monitor have been placed very closely together about one meter above floor on the side of a tall cupboard.
 
-![Schematic](https://github.com/Drolla/WavePlus_Bridge/wiki/wiki/Radon Correlation, Setup.png)
+![Schematic](https://github.com/Drolla/WavePlus_Bridge/wiki/wiki/Radon_Correlation-Setup.png)
 
 The measurements have been performed during 5.3 weeks. 
