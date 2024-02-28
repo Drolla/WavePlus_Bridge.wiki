@@ -30,7 +30,8 @@ The tool runs with Python 3.x. It can be installed as a service that is launched
     * [Setup the Wave Plus Bridge as a Service](#setup-the-wave-plus-bridge-as-a-service)
 * [Raspberry Pi Installation](#raspberry-pi-installation)
     * [Raspbian installation](#raspbian-installation)
-    * [Python Library Installation](#python-library-installation)
+    * [Python Library Installation (Bullseye and before)](#python-library-installation-bullseye-and-before)
+    * [Python Library Installation (Bookworm and later)](#python-library-installation-bookworm-and-later)
 * [Debugging](#debugging)
     * [Some simple checks](#some-simple-checks)
     * [Run the Wave Plus communication test application](#run-the-wave-plus-communication-test-application)
@@ -474,7 +475,7 @@ sudo bluetoothctl
 [bluetooth]# exit
 ```
 
-## Python Library Installation (bullseye and before)
+## Python Library Installation (Bullseye and before)
 
 The Raspbian Buster and later, lite and full versions include both Python 3.7.3. However pip3, the Python Package Installer that is required to install additional packages is not pre-installed on the lite version. The following command will install it:
 
@@ -490,6 +491,31 @@ sudo pip3 install bluepy
 sudo pip3 install paho-mqtt
 ```
 
+## Python Library Installation (Bookworm and later)
+
+The Raspberry Pi OS bookworm and later no longer allows globally installing Python libraries using pip.
+The preferred approach is to create a virtualenv.
+
+
+Use the following to create a virtualenv in the install directory.
+```
+python -m venv /opt/waveplus_bridge
+```
+
+To make sure you are working within the venv for this next step, activate it. This step is optional but it ensures your paths use the correct python binaries.
+
+```
+cd /opt/waveplus_bridge
+source bin/activate
+```
+
+The prompt will change which shows activation was successful. Running `which python` will show the path to the binary is now your virtualenv: `/opt/waveplus_bridge/bin/python`.
+
+Now install the prerequisites with the following command:
+
+```
+pip install -r requirements.txt
+```
 
 # Debugging
 
