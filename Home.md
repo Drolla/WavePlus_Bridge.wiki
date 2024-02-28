@@ -474,10 +474,9 @@ sudo bluetoothctl
 [bluetooth]# exit
 ```
 
+## Python Library Installation (bullseye and before)
 
-## Python Library Installation
-
-The Raspbian Buster lite and full versions include both Python 3.7.3. However pip3, the Python Package Installer that is required to install additional packages is not pre-installed on the lite version. The following command will install it:
+The Raspbian Buster and later, lite and full versions include both Python 3.7.3. However pip3, the Python Package Installer that is required to install additional packages is not pre-installed on the lite version. The following command will install it:
 
 ```
 sudo apt install python3-pip
